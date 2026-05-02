@@ -1,0 +1,23 @@
+{
+  "name": "task-manager-crud-app",
+  "version": "1.0.0",
+  "description": "Profile-based Task Manager CRUD API with MySQL, JWT auth, and role-based access control.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "dotenv": "^16.1.4",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.1",
+    "mysql2": "^3.22.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["task-manager","CRUD","MySQL","JWT","Express","RBAC"],
+  "author": "",
+  "license": "MIT"
+}
